@@ -1,0 +1,6 @@
+{
+  "templates_folder": "05-沉淀/模板",
+  "enable_folder_templates": true,
+  "syntax_highlighting": true,
+  "trigger_on_file_creation": false
+}
