@@ -1,0 +1,6 @@
+{
+  "commitMessage": "vault backup: {{date}}",
+  "autoSaveInterval": 5,
+  "autoPullOnBoot": true,
+  "showStatusBar": true
+}
