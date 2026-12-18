@@ -1,6 +1,20 @@
 {
+  "data_version": 2,
+  "command_timeout": 5,
   "templates_folder": "05-沉淀/模板",
-  "enable_folder_templates": true,
+  "templates_pairs": [],
+  "trigger_on_file_creation_mode": "folder",
+  "only_trigger_for_matching_files": false,
+  "auto_jump_to_cursor": false,
+  "jump_to_cursor_after_file_name": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "folder_templates": [],
+  "file_templates": [],
   "syntax_highlighting": true,
-  "trigger_on_file_creation": false
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [],
+  "startup_templates": [],
+  "intellisense_render": "1",
+  "ignore_folders_on_creation": []
 }
