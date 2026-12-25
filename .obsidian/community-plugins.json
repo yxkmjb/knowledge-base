@@ -2,5 +2,6 @@
   "templater-obsidian",
   "dataview",
   "calendar",
-  "obsidian-git"
+  "obsidian-git",
+  "copilot"
 ]
