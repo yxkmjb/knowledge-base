@@ -2,5 +2,34 @@
   "noteFolder": "00-Inbox",
   "imageFolder": "06-附件/XHS",
   "downloadMedia": true,
-  "frontmatterFields": []
+  "frontmatterFields": [
+    {
+      "id": "field-1798432442298-72abe8",
+      "key": "aliases",
+      "value": "",
+      "enabled": true,
+      "order": 0
+    },
+    {
+      "id": "field-1798432442298-2a7b4e",
+      "key": "created",
+      "value": "{{date}}",
+      "enabled": true,
+      "order": 1
+    },
+    {
+      "id": "field-1798432442298-10a414",
+      "key": "tags",
+      "value": "- 类型/摘录\n- 状态/待加工",
+      "enabled": true,
+      "order": 2
+    },
+    {
+      "id": "field-1798432442298-9323cf",
+      "key": "上级概念",
+      "value": "",
+      "enabled": true,
+      "order": 3
+    }
+  ]
 }
