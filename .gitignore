@@ -7,3 +7,7 @@
 # 系统垃圾
 .DS_Store
 **/.DS_Store
+
+# WorkBuddy 工具产物（非知识内容）
+.workbuddy/
+*.genie
