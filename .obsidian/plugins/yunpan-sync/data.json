@@ -1,0 +1,157 @@
+{
+  "environment": "production",
+  "openapiBaseUrl": "https://openapi.eyun.360.cn/intf.php",
+  "remoteRoot": "/Obsidian/",
+  "remoteRootSelected": false,
+  "accountDirectories": {},
+  "mode": "automatic",
+  "syncStrategy": "two-way",
+  "conflictStrategy": "clean-merge",
+  "intervalMinutes": 30,
+  "paused": false,
+  "deviceId": "f640dbf6-52a4-4d4b-9b02-7a3b7d4535eb",
+  "deviceName": "M5.local-4535eb",
+  "ownerQid": "0",
+  "syncObsidianConfig": false,
+  "excludedExtensions": "",
+  "filterRules": [
+    {
+      "id": "workspace-v1-desktop",
+      "pattern": ".obsidian/workspace.json",
+      "enabled": true,
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "workspace-v1-mobile",
+      "pattern": ".obsidian/workspace-mobile.json",
+      "enabled": true,
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "workspace-v1-legacy",
+      "pattern": ".obsidian/workspace",
+      "enabled": true,
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-1",
+      "enabled": true,
+      "pattern": "**/*.nutstore-sync-*.download",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-2",
+      "enabled": true,
+      "pattern": "**/__MACOSX",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-3",
+      "enabled": true,
+      "pattern": "**/.DS_Store",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-4",
+      "enabled": true,
+      "pattern": "**/.env",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-5",
+      "enabled": true,
+      "pattern": "**/.nomedia",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-6",
+      "enabled": true,
+      "pattern": "**/.env.*",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-7",
+      "enabled": true,
+      "pattern": "**/.git",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-8",
+      "enabled": true,
+      "pattern": "**/.github",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-9",
+      "enabled": true,
+      "pattern": "**/.gitlab",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-10",
+      "enabled": true,
+      "pattern": "**/.idea",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-11",
+      "enabled": true,
+      "pattern": "**/.svn",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-12",
+      "enabled": true,
+      "pattern": "**/.trash",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-13",
+      "enabled": true,
+      "pattern": "**/.vscode",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-14",
+      "enabled": true,
+      "pattern": "**/.codex",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-15",
+      "enabled": true,
+      "pattern": "**/.opencode",
+      "action": "exclude",
+      "caseSensitive": false
+    },
+    {
+      "id": "default-16",
+      "enabled": true,
+      "pattern": "**/.claude",
+      "action": "exclude",
+      "caseSensitive": false
+    }
+  ],
+  "minFileSizeMB": 0,
+  "maxFileSizeMB": 30,
+  "mobileFilterVersion": 0,
+  "workspaceFilterVersion": 1,
+  "deviceNameSource": "system"
+}
