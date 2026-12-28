@@ -11,3 +11,6 @@
 # WorkBuddy 工具产物（非知识内容）
 .workbuddy/
 *.genie
+
+# 含 API token 的插件配置（安全：不入库）
+.obsidian/plugins/wechat-obsync/data.json
