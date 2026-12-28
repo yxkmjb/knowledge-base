@@ -1,9 +1,11 @@
 {
   "environment": "production",
   "openapiBaseUrl": "https://openapi.eyun.360.cn/intf.php",
-  "remoteRoot": "/Obsidian/",
-  "remoteRootSelected": false,
-  "accountDirectories": {},
+  "remoteRoot": "/多种格式预览库/",
+  "remoteRootSelected": true,
+  "accountDirectories": {
+    "2730459840:0": "/多种格式预览库/"
+  },
   "mode": "automatic",
   "syncStrategy": "two-way",
   "conflictStrategy": "clean-merge",
@@ -17,22 +19,22 @@
   "filterRules": [
     {
       "id": "workspace-v1-desktop",
-      "pattern": ".obsidian/workspace.json",
       "enabled": true,
+      "pattern": ".obsidian/workspace.json",
       "action": "exclude",
       "caseSensitive": false
     },
     {
       "id": "workspace-v1-mobile",
-      "pattern": ".obsidian/workspace-mobile.json",
       "enabled": true,
+      "pattern": ".obsidian/workspace-mobile.json",
       "action": "exclude",
       "caseSensitive": false
     },
     {
       "id": "workspace-v1-legacy",
-      "pattern": ".obsidian/workspace",
       "enabled": true,
+      "pattern": ".obsidian/workspace",
       "action": "exclude",
       "caseSensitive": false
     },
