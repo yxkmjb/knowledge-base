@@ -14,3 +14,11 @@
 
 # 含 API token 的插件配置（安全：不入库）
 .obsidian/plugins/wechat-obsync/data.json
+
+# 凭证与运行时产物（安全/噪音排除）
+.obsidian/plugins/wechat-note-helper/data.json
+.obsidian/plugins/wechat-note-helper/pending-localize-queue.json
+.obsidian/plugins/wechat-note-helper/url-local-map.json
+.obsidian/.obsidian-sync-helper-backup/
+.yunpan-sync/
+.obsidian/plugins/yunpan-sync/sync.sqlite
