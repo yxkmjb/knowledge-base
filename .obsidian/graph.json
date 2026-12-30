@@ -1,12 +1,69 @@
 {
   "collapse-filter": true,
   "search": "",
-  "showTags": false,
+  "showTags": true,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:03-项目与工作",
+      "color": {
+        "a": 1,
+        "rgb": 15255198
+      }
+    },
+    {
+      "query": "path:04-读书与成长",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "path:02-文章与资料总结",
+      "color": {
+        "a": 1,
+        "rgb": 4886745
+      }
+    },
+    {
+      "query": "path:06-沉淀",
+      "color": {
+        "a": 1,
+        "rgb": 13206055
+      }
+    },
+    {
+      "query": "path:01-灵感与备忘",
+      "color": {
+        "a": 1,
+        "rgb": 10189769
+      }
+    },
+    {
+      "query": "path:Clippings",
+      "color": {
+        "a": 1,
+        "rgb": 12110136
+      }
+    },
+    {
+      "query": "path:笔记同步助手",
+      "color": {
+        "a": 1,
+        "rgb": 3973536
+      }
+    },
+    {
+      "query": "path:05-AI提示词与工作流",
+      "color": {
+        "a": 1,
+        "rgb": 3061944
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
