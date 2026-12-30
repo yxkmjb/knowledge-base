@@ -115,27 +115,27 @@ Markdown 的常用语法通常十分钟左右就能掌握，日常写作和整�
     
     **核心观点：**知识库的长期效果取决于规则是否清晰、协作是否形成反馈，以及系统能否根据实际问题持续迭代，而不只是取决于最初选择了哪一款工具。
     
-    ![视频开头：知识库上手与制定规则](https://relay-1.bijitongbu.site/p/f31411205a78b64946de795a256fb353.jpg)
+    ![[../images/ef939f55db0d663ea6a9c7e9c2484e2c_MD5.jpg|视频开头：知识库上手与制定规则]]
     
     视频开头：知识库上手与制定规则
     
-    ![个人知识库规则示例：区分原创内容、外部引用与未知信息](https://relay-1.bijitongbu.site/p/f5fd112f9c3722ff54ee969b69785147.jpg)
+    ![[../images/f5fd112f9c3722ff54ee969b69785147_MD5.jpg|个人知识库规则示例：区分原创内容、外部引用与未知信息]]
     
     个人知识库规则示例：区分原创内容、外部引用与未知信息
     
-    ![将规则写入规则文件，并说明目录结构和笔记方法](https://relay-1.bijitongbu.site/p/e85883f420ce599050a6c6cc85ea1a01.jpg)
+    ![[../images/6ddfc9b2a06a7fe6a65920e71729bb91_MD5.jpg|将规则写入规则文件，并说明目录结构和笔记方法]]
     
     将规则写入规则文件，并说明目录结构和笔记方法
     
-    ![每周复盘对话并归类问题的工作流](https://relay-1.bijitongbu.site/p/9493d19a3680990b623b6d1c8d2241f5.jpg)
+    ![[../images/9493d19a3680990b623b6d1c8d2241f5_MD5.jpg|每周复盘对话并归类问题的工作流]]
     
     每周复盘对话并归类问题的工作流
     
-    ![知识库初期关于文档格式与 Markdown、Obsidian 的建议](https://relay-1.bijitongbu.site/p/474cee95022300d959452801e6ace4e9.jpg)
+    ![[../images/474cee95022300d959452801e6ace4e9_MD5.jpg|知识库初期关于文档格式与 Markdown、Obsidian 的建议]]
     
     知识库初期关于文档格式与 Markdown、Obsidian 的建议
     
-    ![文档数量增加后引入知识库评估体系](https://relay-1.bijitongbu.site/p/9d0c5bad8c96dae462ca2c1d31655f21.jpg)
+    ![[../images/9d0c5bad8c96dae462ca2c1d31655f21_MD5.jpg|文档数量增加后引入知识库评估体系]]
     
     文档数量增加后引入知识库评估体系
     
