@@ -31,7 +31,7 @@ id: b5f7b93a-efa5-4d2b-bf18-ef764fdee8ee
 
   
 
-![Image](https://relay-1.bijitongbu.site/p/06d07fd68c2eac8cc4142755e4b14cea.png)
+![[../images/c990c8141d62904a8f42bd55ef0bcf8b_MD5.jpg|Image]]
 
 ---
 

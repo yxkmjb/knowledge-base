@@ -24,7 +24,7 @@ id: c6045a77-d93a-46a1-81bf-9d3f3900c283
 
   
 
-![Image](https://relay-1.bijitongbu.site/p/0f1f6bc2b7fe573cb22c2215d1a0dace.png)
+![[../images/f386427e30603dc1aabb9b8ef1ddd666_MD5.jpg|Image]]
 
 ---
 

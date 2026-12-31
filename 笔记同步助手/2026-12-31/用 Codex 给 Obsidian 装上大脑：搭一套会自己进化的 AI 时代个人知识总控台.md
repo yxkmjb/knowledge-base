@@ -20,9 +20,9 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 作者：令狐（令狐AI复利实验室）
 
-![视频封面](https://relay-1.bijitongbu.site/p/de6866e4eb35113f968e4d3a635d420f.jpg)
+![[../images/c59e7b704414717901a2ad50e9f6c6b5_MD5.jpg|视频封面]]
 
-![视频开头画面](https://relay-1.bijitongbu.site/p/68c524364131810f657e81d17aa2e178.jpg)
+![[../images/68c524364131810f657e81d17aa2e178_MD5.jpg|视频开头画面]]
 
 00:02
 
@@ -30,7 +30,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 这期视频讨论 Obsidian 在 AI 时代的定位：它不只是一款免费的笔记软件，而是最适合人与 AI 相互交互的个人知识总控台。视频说明指出，Obsidian 负责知识的储存、展示与连接，Codex 负责阅读、理解、整理与更新，自动化工作流负责让整套系统持续运转。
 
-![讲述 Obsidian 在 AI 时代定位的画面](https://relay-1.bijitongbu.site/p/f59f95c456c6f284d61407fe2f0faebf.jpg)
+![[../images/5b10cdf2b7bd5ad21b902e8714ef21ed_MD5.jpg|讲述 Obsidian 在 AI 时代定位的画面]]
 
 00:15 · 讲述 Obsidian 在 AI 时代定位的画面
 
@@ -38,7 +38,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 过去用云端笔记软件写下的资料，往往被锁在商业公司的在线服务器和封闭格式里，AI 进不去，用户也难以完整带走。Obsidian 掌门人提出过一条底层哲学：“文件大于软件”。在 Obsidian 中写下的每个字，底层都是直接躺在自己电脑文件夹里的 Markdown 纯文本文档，任何设备都能直接打开，五十年后依然清晰可读。
 
-![Markdown 纯文本文件直接存放在本地文件夹](https://relay-1.bijitongbu.site/p/d7201626b4bbff2e1632610a1d5b169a.jpg)
+![[../images/052d4a463a626b65830278059f709118_MD5.jpg|Markdown 纯文本文件直接存放在本地文件夹]]
 
 00:44 · Markdown 纯文本文件直接存放在本地文件夹
 
@@ -48,7 +48,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 视频提到，想用好 Obsidian，第一步不要急着装几十个花哨的插件；高段位玩家反而在做减法，先在底座里装入一套历经时间检验的现代卡片盒架构。这套架构源自德国学者卢曼——他一辈子靠书桌旁几个木头抽屉里的九万张手写卡片，单枪匹马写出五十多部学术专著和几百篇高水平论文。
 
-![介绍卢曼与卡片盒笔记法的画面](https://relay-1.bijitongbu.site/p/08f5601e2b929c52007035ddaafa88fd.jpg)
+![[../images/56671fe7fa5e50bf5b397df198d7765f_MD5.jpg|介绍卢曼与卡片盒笔记法的画面]]
 
 02:17 · 介绍卢曼与卡片盒笔记法的画面
 
@@ -58,7 +58,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 在高手推荐的 Obsidian 架构里，最外层只保留四个一级文件夹，多一层套娃都不要：
 
-![四个一级文件夹的结构示意](https://relay-1.bijitongbu.site/p/bb682f4e7c8e8dfa21ec7a80a2d2307d.jpg)
+![[../images/bb682f4e7c8e8dfa21ec7a80a2d2307d_MD5.jpg|四个一级文件夹的结构示意]]
 
 02:50 · 四个一级文件夹的结构示意
 
@@ -79,7 +79,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 现在不需要像以前那样写复杂代码去查笔记，直接打开 Obsidian 官方自带的核心功能 Bases，也就是原生动态数据库视图。只要每张卡片顶部带有几行清爽的属性标签，比如标注好领域、来源和状态，点一下鼠标，散落在库里的卡片就能一秒切换成可视化看板一样的精美画廊墙、阅读书单或者项目进度表。
 
-![Bases 动态视图把卡片切换成画廊墙](https://relay-1.bijitongbu.site/p/2d6210c528f3ede3d9d14d1c3f129efd.jpg)
+![[../images/abfdb8dca4fd7e4c4ca86c63a26e6749_MD5.jpg|Bases 动态视图把卡片切换成画廊墙]]
 
 06:26 · Bases 动态视图把卡片切换成画廊墙
 
@@ -93,13 +93,13 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 无论是主力笔记本，还是家里 24 小时不关机的桌面工作站，所有深度阅读、双屏对照写作、星系图谱推演以及本地 AI 智能体的挂载，全部放在电脑端完成。
 
-![电脑端进行深度阅读与写作](https://relay-1.bijitongbu.site/p/a78cb53db5b476f5911badd2dc12f2d7.jpg)
+![[../images/9d4d5e13ff1f397633ad11fd569b4fe0_MD5.jpg|电脑端进行深度阅读与写作]]
 
 04:44 · 电脑端进行深度阅读与写作
 
 在电脑浏览器里，只需安装官方免费出品的剪藏工具 Obsidian Web Clipper。平时看到任何深度好文、技术博客或者带字幕的长视频，点一下浏览器右上角，一秒钟就能去掉广告杂讯，把干干净净的纯文本连同原文链接直接射进收件箱。
 
-![用 Obsidian Web Clipper 剪藏网页](https://relay-1.bijitongbu.site/p/2a5ce43ad3e95b748e48412949a50add.jpg)
+![[../images/037718ba8f5ed551956cba94f699afbc_MD5.jpg|用 Obsidian Web Clipper 剪藏网页]]
 
 05:00 · 用 Obsidian Web Clipper 剪藏网页
 
@@ -107,7 +107,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 因为文件存在本地，云端同步怎么选最稳？视频按使用场景划出三条黄金路线：
 
-![云端同步的三条路线](https://relay-1.bijitongbu.site/p/de94b1d3be46a48403f32cbfc60ce7d7.jpg)
+![[../images/5d27326a1fe20d7658307516bd931bfc_MD5.jpg|云端同步的三条路线]]
 
 05:22 · 云端同步的三条路线
 
@@ -117,13 +117,13 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 关于 iCloud 有一条老兵避坑提醒：必须在电脑的访达和手机的文件 App 里为相关节点保留“下载”选项，否则系统一旦为省空间自动把本地文件卸载到云端，不仅手机上打开会一直转圈，电脑里的 AI 智能体读文件时也会当场扑空。
 
-![iCloud 同步的“保留下载”选项](https://relay-1.bijitongbu.site/p/596dab6fd9b3d2638f0fa0487e9fe5e7.jpg)
+![[../images/1939810e96edd507faf49c5d486bc2d0_MD5.jpg|iCloud 同步的“保留下载”选项]]
 
 05:50 · iCloud 同步的“保留下载”选项
 
 使用 Remotely Save 加 Git 备份，则既有随手同步的便利，又有随时穿越回任意一天的无限后悔药。
 
-![Remotely Save 与 Git 版本备份](https://relay-1.bijitongbu.site/p/7f71888eb8e4d625978774a80c095f36.jpg)
+![[../images/35ed65d3583c9c43d46345f5d50bde9a_MD5.jpg|Remotely Save 与 Git 版本备份]]
 
 06:21 · Remotely Save 与 Git 版本备份
 
@@ -131,7 +131,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 手机端要彻底减负，只做两件最舒服的事，千万别在几寸大的手机屏幕上折腾复杂排版和插件：第一件是极速捕捉——走路、散步、坐车时脑子里突然蹦出一个好点子，或刷到一条值得深挖的线索，点开手机桌面快捷入口，直接语音转文字说上三句话，三秒钟丢进收件箱，锁屏继续走路，零心理负担。
 
-![手机端语音转文字快速捕捉想法](https://relay-1.bijitongbu.site/p/c5364e74eff111b53511c7c9bfe02493.jpg)
+![[../images/b6b7c5cc873e028bb9f3fca87cb1cd38_MD5.jpg|手机端语音转文字快速捕捉想法]]
 
 06:38 · 手机端语音转文字快速捕捉想法
 
@@ -145,7 +145,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 借助 Obsidian 的纯文本底座，视频把归类、打标、拆卡片、连双链这整套体力活百分百交给 AI 全自动完成。在已经建好的 Obsidian 根目录里，内置了一份用大白话写成的归档与拆卡规则，定死三条规矩：全库只准用八个核心领域的标准属性；什么样的观点只得拆成独立原子卡片；以及原件只读、绝不乱删。
 
-![归档与拆卡规则文档](https://relay-1.bijitongbu.site/p/b01f8fd0dd895a3c966071d3e739d0da.jpg)
+![[../images/d4ea3fd3737da0c3cb09222f4bba09ec_MD5.jpg|归档与拆卡规则文档]]
 
 07:56 · 归档与拆卡规则文档
 
@@ -155,7 +155,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 -   自动把几千字的水分挤干，把最硬核的内容拆解成一张三五百字、一卡一观点的标准原子卡片，送进卡片盒。
 -   自动检索卡片盒里过去半年攒下的所有旧卡片，帮新卡片精准挂上双向链接，甚至在卡片末尾贴心附上一段提示，说明今天新案例可以如何作为旧卡片观点的反面印证。
 
-![AI 自动拆卡与挂接双向链接](https://relay-1.bijitongbu.site/p/563ddd03f44005a870d82055fc694717.jpg)
+![[../images/81d8e6ca5ef0e9295f8ba928b17d95ac_MD5.jpg|AI 自动拆卡与挂接双向链接]]
 
 08:30 · AI 自动拆卡与挂接双向链接
 
@@ -167,7 +167,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 很多人搭完早报系统后还差临门一脚：如果早报发在聊天软件或普通邮件里，看完当天就沉底了，今天的情报和上个月的趋势完全连不起来，没法沉淀成复利。现在把晨报系统的终点站统一焊死在 Obsidian 的每日晨报文件夹里。
 
-![每日信息早餐写入 Obsidian 的画面](https://relay-1.bijitongbu.site/p/caa89d07778521fcc1e2de9c4fe6f261.jpg)
+![[../images/a65af059edd753b437ce13ebcc536590_MD5.jpg|每日信息早餐写入 Obsidian 的画面]]
 
 10:30 · 每日信息早餐写入 Obsidian 的画面
 
@@ -179,7 +179,7 @@ id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 
 视频最后强调，整套架构不需要自己从零手动拼装。作者已经把四个抽屉、现代卡片盒底座、官方 Bases 零代码视图配置、三端同步避坑清单、AI 自动归类拆卡规则以及对接每日信息早餐的标准晨报模板，全部封装进了一套开箱即用的“Obsidian 全站架构师”AI skill。
 
-![全站架构师 AI skill 一键搭建的总结画面](https://relay-1.bijitongbu.site/p/7e205c7f172ecfa4a93ea6be56d403ec.jpg)
+![[../images/ba43563b000de9792b84f5d7d7d155c0_MD5.jpg|全站架构师 AI skill 一键搭建的总结画面]]
 
 12:26 · 全站架构师 AI skill 一键搭建的总结画面
 
