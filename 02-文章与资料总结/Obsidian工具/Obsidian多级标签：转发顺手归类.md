@@ -6,6 +6,8 @@ saved: 2026-12-30 10:54:23
 tags:
   - 笔记同步助手
 id: 77eaf9db-1efb-4253-b1ff-d272dd20c76a
+digested: 2027-01-01
+归档: "02-文章与资料总结/Obsidian工具"
 ---
 
 公众号名称：笔记同步助手
@@ -31,31 +33,31 @@ id: 77eaf9db-1efb-4253-b1ff-d272dd20c76a
 
 图1：
 
-![[../images/69eb3728d6a747673101d1b00773b2ed_MD5.jpg|Image]]
+![[69eb3728d6a747673101d1b00773b2ed_MD5.jpg|Image]]
 
 图2：
 
-![[../images/8bc762b079af64b897086375f6e9584a_MD5.jpg|Image]]
+![[8bc762b079af64b897086375f6e9584a_MD5.jpg|Image]]
 
 图3：
 
-![[../images/97042c48843944120f3d6edb96f7f331_MD5.jpg|Image]]
+![[97042c48843944120f3d6edb96f7f331_MD5.jpg|Image]]
 
 图4：
 
-![[../images/6a083ff3ecd4cedd4fc7b23cc1ce6447_MD5.jpg|Image]]
+![[6a083ff3ecd4cedd4fc7b23cc1ce6447_MD5.jpg|Image]]
 
 图5：
 
-![[../images/b0fa9201cf05ba29b2681bd0d9af47a2_MD5.jpg|Image]]
+![[b0fa9201cf05ba29b2681bd0d9af47a2_MD5.jpg|Image]]
 
 图6：
 
-![[../images/192c547875bbcfc55be13831045aebea_MD5.jpg|Image]]
+![[192c547875bbcfc55be13831045aebea_MD5.jpg|Image]]
 
 图7：
 
-![[../images/3f1547cf9c5d7400d1fab769e6e4ee3c_MD5.jpg|Image]]
+![[3f1547cf9c5d7400d1fab769e6e4ee3c_MD5.jpg|Image]]
 
 ---
 

@@ -6,6 +6,8 @@ saved: 2026-12-30 13:34:10
 tags:
   - 笔记同步助手
 id: 44682266-ce14-4be3-9ebd-280f96ecb11e
+digested: 2027-01-01
+归档: "02-文章与资料总结/Obsidian工具"
 ---
 
 作者: 韩嗝嗝Focus
@@ -26,7 +28,7 @@ id: 44682266-ce14-4be3-9ebd-280f96ecb11e
 
   
 
-![[../images/3525468f0b7910b0b0f4342744cfe0c7_MD5.jpg|Image]]
+![[3525468f0b7910b0b0f4342744cfe0c7_MD5.jpg|Image]]
 
 ---
 

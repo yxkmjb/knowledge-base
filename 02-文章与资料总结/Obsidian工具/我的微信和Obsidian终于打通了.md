@@ -6,6 +6,8 @@ saved: 2026-12-29 23:14:35
 tags:
   - 笔记同步助手
 id: 0b99c97f-cd4a-40f3-a7a9-ff67901f3a27
+digested: 2027-01-01
+归档: "02-文章与资料总结/Obsidian工具"
 ---
 
 公众号名称：维客笔记
@@ -14,7 +16,7 @@ id: 0b99c97f-cd4a-40f3-a7a9-ff67901f3a27
 
 发布时间：2026-05-06 17:30
 
-![[../images/ff6487f2fc6637bc2d6dec1afa728b3b_MD5.png]]
+![[ff6487f2fc6637bc2d6dec1afa728b3b_MD5.png]]
 
 大家好，我是来自1037号森林的维客！
 
@@ -33,13 +35,13 @@ Tip
 
 Example
 
-![[../images/fb372dff930406ea81b3194aee5eadfd_MD5.jpg]]
+![[fb372dff930406ea81b3194aee5eadfd_MD5.jpg]]
 
 前段时间，经过咖佬的介绍，终于找到了一个不错的解决方案，并且它所解决的问题远不止于同步微信消息这么简单，还支持将微信作为剪藏各种文章（微信公众号、知乎、小红书等）的入口。
 
   
 
-![[../images/7e895cc554a9bdeddea7923606e20c9f_MD5.png]]
+![[7e895cc554a9bdeddea7923606e20c9f_MD5.png]]
 
   
 
@@ -59,7 +61,7 @@ Tip
 
   
 
-![[../images/6a87afff0594c2889c6972726de1fcc3_MD5.png]]
+![[6a87afff0594c2889c6972726de1fcc3_MD5.png]]
 
   
 
@@ -69,7 +71,7 @@ Tip
 
   
 
-![[../images/0f2ec6e29bea04ab5346b05b2b3518ed_MD5.png]]
+![[0f2ec6e29bea04ab5346b05b2b3518ed_MD5.png]]
 
   
 
@@ -87,7 +89,7 @@ Tip
 
   
 
-![[../images/9994b6d852ecab6ee5a749462f487632_MD5.gif]]
+![[9994b6d852ecab6ee5a749462f487632_MD5.gif]]
 
   
 
@@ -99,7 +101,7 @@ Tip
 
   
 
-![[../images/aeabeef431e7f36c721fad8b2b108bd7_MD5.gif]]
+![[aeabeef431e7f36c721fad8b2b108bd7_MD5.gif]]
 
   
 并且像小红书、小绿书&即刻中多图轮播的图文帖子剪藏也不在话下，标题、文字&图片，一步到位，不用自己再一张张长按保存图片了👍。  
@@ -131,7 +133,7 @@ Tip
 
 Example
 
-![[../images/6cfe4af0b3387d20e124472af2399ca3_MD5.png]]
+![[6cfe4af0b3387d20e124472af2399ca3_MD5.png]]
 
 此时，就可以借用笔记同步助手，将其剪藏到 Obsidian 里，进行各种处理和学习。
 
@@ -164,7 +166,7 @@ Example
 
 Example
 
-![[../images/cffd45baa43bcd1470ae44a1eb61d53d_MD5.png]]
+![[cffd45baa43bcd1470ae44a1eb61d53d_MD5.png]]
 
 下面分享我自己的配置，大家可以根据自己的需求修改，当然也可以使用插件的默认配置。
 
@@ -176,7 +178,7 @@ Example
     同步频率我设置的是 6 小时，我不需要那么频繁的同步。
     
 
-![[../images/8d485b946a464373d89e0eca49cdd941_MD5.png]]
+![[8d485b946a464373d89e0eca49cdd941_MD5.png]]
 
   
 
@@ -191,7 +193,7 @@ Example
 
   
 
-![[../images/bfec74929722e996351571db00cfe2f6_MD5.png]]
+![[bfec74929722e996351571db00cfe2f6_MD5.png]]
 
   
 
@@ -208,7 +210,7 @@ Example
 
   
 
-![[../images/251e382c939bef6d8672fa956fc05237_MD5.png]]
+![[251e382c939bef6d8672fa956fc05237_MD5.png]]
 
   
 
@@ -227,13 +229,13 @@ Example
 
   
 
-![[../images/94ab07d425d7d72e7e49747fb8441068_MD5.png]]
+![[94ab07d425d7d72e7e49747fb8441068_MD5.png]]
 
 对于图片处理，因为我主要是使用图床来管理图片，所以这里选择下载到本地，然后借助图床接力自动上传到我的图床，十分方便省心。
 
   
 
-![[../images/ae36425165d544831cdf879ab6bb2417_MD5.png]]
+![[ae36425165d544831cdf879ab6bb2417_MD5.png]]
 
   
 
@@ -251,13 +253,13 @@ Example
 
 Example
 
-![[../images/0e73bda69a42de4cd5c51409ceae87a1_MD5.png]]
+![[0e73bda69a42de4cd5c51409ceae87a1_MD5.png]]
 
 在 Obsidian 里除了自动同步剪藏的内容外，也可以手动单击侧边工具栏同步助手插件的图标。
 
   
 
-![[../images/fac517156eb7a2b0a9486d8afba5f67a_MD5.png]]
+![[fac517156eb7a2b0a9486d8afba5f67a_MD5.png]]
 
   
 
@@ -269,7 +271,7 @@ Example
 
   
 
-![[../images/ac9d136822f291015a3998e535eef04e_MD5.jpg]]
+![[ac9d136822f291015a3998e535eef04e_MD5.jpg]]
 
 https://www.bijitongbu.site/
 
