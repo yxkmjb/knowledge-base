@@ -15,6 +15,8 @@ tags:
   - AI智能体
   - LLMWiki
   - Obsidian
+  - 状态/已消化
+  - 类型/摘录
 id: d4888d97-a0a5-45f4-ab4a-1ddd7c6697f9
 digested: 2027-01-01
 归档: "02-文章与资料总结"

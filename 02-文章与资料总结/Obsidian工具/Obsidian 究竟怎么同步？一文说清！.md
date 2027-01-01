@@ -5,6 +5,9 @@ url: https://www.xiaohongshu.com/discovery/item/6b28eab6000000002a00736e?source=
 saved: 2026-12-30 13:34:04
 tags:
   - 笔记同步助手
+  - 主题/Obsidian
+  - 状态/已消化
+  - 类型/摘录
 id: c6045a77-d93a-46a1-81bf-9d3f3900c283
 digested: 2027-01-01
 归档: "02-文章与资料总结/Obsidian工具"

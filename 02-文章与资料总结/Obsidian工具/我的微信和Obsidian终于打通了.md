@@ -5,6 +5,9 @@ url: https://mp.weixin.qq.com/s?__biz=Mzk2NDU0NDczMg==&mid=2247493665&idx=1&sn=d
 saved: 2026-12-29 23:14:35
 tags:
   - 笔记同步助手
+  - 主题/Obsidian
+  - 状态/已消化
+  - 类型/摘录
 id: 0b99c97f-cd4a-40f3-a7a9-ff67901f3a27
 digested: 2027-01-01
 归档: "02-文章与资料总结/Obsidian工具"

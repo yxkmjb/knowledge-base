@@ -5,6 +5,9 @@ url: https://www.xiaohongshu.com/discovery/item/6b0fd2d2000000002803b5dc?source=
 saved: 2026-12-30 12:43:27
 tags:
   - 笔记同步助手
+  - 主题/知识库
+  - 状态/已消化
+  - 类型/摘录
 id: e34027b0-d161-4eac-8bf4-c49bddf92b04
 digested: 2027-01-01
 归档: "02-文章与资料总结/知识库系列"
