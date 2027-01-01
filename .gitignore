@@ -23,3 +23,6 @@
 .yunpan-sync/
 .obsidian/plugins/yunpan-sync/sync.sqlite
 .claudian/
+.agents/
+.claude/
+Excalidraw/
